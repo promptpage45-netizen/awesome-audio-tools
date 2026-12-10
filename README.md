@@ -36,6 +36,7 @@
 
 - `ffmpeg` - Convert anything: `ffmpeg -i input.wav output.mp3`
 - `sox` - Sound eXchange: `sox input.wav output.ogg`
+- [`split2flac-rs`](https://github.com/gekowa/split2flac-rs) - Split an album into FLAC tracks using its CUE sheet: `split2flac-rs -cue album.cue album.flac`
 
 ---
 
