@@ -44,6 +44,7 @@
 - **[Audacity](https://audacityteam.org)** - Free, open-source
 - **[Ocenaudio](https://ocenaudio.com)** - Cross-platform, easy to use
 - **[WavePad](https://nch.com.au/wavepad)** - Feature-rich
+- **[CutVocals.online](https://cutvocals.online)** - Free browser vocal remover, no signup
 
 ---
 
