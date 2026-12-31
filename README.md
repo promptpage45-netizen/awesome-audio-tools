@@ -31,6 +31,7 @@
 - **[FFmpeg](https://ffmpeg.org)** - The Swiss Army knife of audio/video
 - **[Audacity](https://audacityteam.org)** - Free audio editor with conversion
 - **[XMedia Recode](https://xmedia-recode.de)** - Windows converter
+- **[AudioGrab](https://github.com/Yang-YTY123/audiograb-video-audio-extractor)** - Extracts 192 kbps MP3 audio from videos on Windows 10/11 x64, with batch processing and an optional trim-before-extract editor.
 
 ### Command Line
 
